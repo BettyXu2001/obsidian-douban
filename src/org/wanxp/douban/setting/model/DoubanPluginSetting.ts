@@ -1,9 +1,9 @@
-import {CustomProperty} from "./CustomProperty";
-import {SyncHandledData} from "./SyncHandledData";
-import {ArraySetting} from "./ArraySetting";
-import {ScoreSetting} from "./ScoreSetting";
+import { CustomProperty } from "./CustomProperty";
+import { SyncHandledData } from "./SyncHandledData";
+import { ArraySetting } from "./ArraySetting";
+import { ScoreSetting } from "./ScoreSetting";
 import PictureBedSetting from "./PictureBedSetting";
-import {SupportType} from "../../../constant/Constsant";
+import { SupportType } from "../../../constant/Constsant";
 
 export interface DoubanPluginSetting {
 	onlineSettingsFileName: string;
@@ -42,4 +42,5 @@ export interface DoubanPluginSetting {
 	arraySettings: ArraySetting[],
 	scoreSetting: ScoreSetting,
 	searchDefaultType: SupportType,
+	language: string,
 }
