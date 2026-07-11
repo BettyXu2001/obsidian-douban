@@ -43,4 +43,5 @@ export interface DoubanPluginSetting {
 	scoreSetting: ScoreSetting,
 	searchDefaultType: SupportType,
 	language: string,
+	actorMaxCount: number,
 }

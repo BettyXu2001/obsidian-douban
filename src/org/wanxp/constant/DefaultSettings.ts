@@ -64,6 +64,7 @@ export const DEFAULT_SETTINGS: DoubanPluginSetting = {
 	},
 	searchDefaultType: SupportType.all,
 	language: 'en',
+	actorMaxCount: 6,
 
 }
 
